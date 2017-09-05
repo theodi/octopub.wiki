@@ -5,3 +5,7 @@ These pages are for advanced topics - for basic usage information, see [Octopub'
 ## Administration
 
 * [[Allocating specific schemas to users|Allocating-specific-schemas-to-users]]
+
+## Setup
+
+* [[GitHub OAuth setup|GitHub-OAuth-setup]]
